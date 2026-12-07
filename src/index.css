@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-gold: #FFC83D;
+    --brand-maroon: #981B27;
+    --brand-burgundy: #65151D;
+    --brand-cream: #FFF0D1;
+    --brand-ivory: #FFF8EB;
+    --brand-kraft: #B98750;
+    --brand-olive: #667447;
+    --brand-charcoal: #241A17;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #241A17;
+    background-color: #FFF8EB;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle traditional ornamental border pattern */
+.ornament-frame {
+  background-image: radial-gradient(circle at 1px 1px, rgba(152, 27, 39, 0.14) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.kraft-texture {
+  background-color: #B98750;
+  background-image:
+    radial-gradient(rgba(36, 26, 23, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(255, 240, 209, 0.08) 1px, transparent 0);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
+
+/* Custom thin scrollbar for drawers */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(152, 27, 39, 0.22);
+  border-radius: 9999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

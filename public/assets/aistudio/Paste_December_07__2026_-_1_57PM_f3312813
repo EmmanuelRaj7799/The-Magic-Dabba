@@ -1,0 +1,1145 @@
+
+THE MAGIC DABBA
+ULTRA-PREMIUM 3D ANIMATED E-COMMERCE WEBSITE
+COMPLETE MASTER DEVELOPMENT PROMPT V2.0
+
+
+1. PROJECT OVERVIEW
+Act as a world-class creative director, luxury brand designer, senior full-stack developer, 3D artist, motion designer, and e-commerce architect.
+Your mission is to design and develop an extraordinary, ultra-premium, cinematic, fully responsive, 3D animated e-commerce website for an Indian homemade sweets and snacks business.
+Brand Name: THE MAGIC DABBA
+Brand Tagline: Magic in Every Bite
+Business Contact Number: +91 96663 52299
+WhatsApp Business Number: +91 96663 52299
+Primary Market: India
+Currency: Indian Rupees (INR)
+Primary Website Language: English
+The website must combine:
+
+* Authentic South Indian food heritage.
+* Ultra-premium luxury branding.
+* Photorealistic 3D product experiences.
+* Cinematic scroll-triggered animations.
+* Traditional Indian decorative artistry.
+* Interactive product discovery.
+* Advanced e-commerce functionality.
+* Seamless WhatsApp ordering.
+* One-click telephone calling.
+* Beautiful mobile responsiveness.
+* Exceptional user experience.
+This must NOT look like a generic food website, basic online store, ordinary Shopify template, or standard React landing page.
+The final result should feel like a premium digital flagship store created by a world-class creative agency.
+The website should be visually memorable, emotionally engaging, technically sophisticated, and commercially functional.
+Core Creative Philosophy:
+"Where Traditional Indian Flavours Meet Extraordinary Digital Magic."
+
+
+2. REFERENCE IMAGE ANALYSIS
+I am providing reference images containing the original branding, packaging concepts, products, and visual identity of The Magic Dabba.
+Carefully analyze every reference image before designing the website.
+Extract and preserve:
+
+1. The original Magic Dabba logo.
+2. The illustrated chef mascot.
+3. Golden-yellow brand backgrounds.
+4. Royal-maroon typography.
+5. Traditional ornamental borders.
+6. Authentic Indian decorative elements.
+7. Kraft-paper packaging.
+8. Glass jars.
+9. Premium sweets boxes.
+10. Savoury packaging.
+11. Podi packaging.
+12. Festive gift packaging.
+13. The complete product catalog.
+14. The brand's homemade-food positioning.
+15. The tagline "Magic in Every Bite."
+Do not invent an unrelated brand identity.
+Preserve the recognizable original logo.
+If necessary, recreate the logo as a clean SVG while maintaining its original composition, typography, chef illustration, and colors.
+The brand must remain recognizable while being elevated to a premium international design standard.
+
+
+3. PREMIUM BRAND COLOR PALETTE
+Use the original reference-image colors as the primary design foundation.
+Primary Golden Yellow
+HEX: #FFC83D
+Use for:
+
+* Brand highlights.
+* Product packaging labels.
+* Decorative elements.
+* Premium visual accents.
+* Selected section backgrounds.
+* Button hover states.
+Royal Maroon
+HEX: #981B27
+Use for:
+
+* Primary buttons.
+* Headings.
+* Navigation accents.
+* Decorative ornaments.
+* Premium section details.
+Deep Burgundy
+HEX: #65151D
+Use for:
+
+* Cinematic backgrounds.
+* Footer.
+* Luxury storytelling sections.
+* Premium transitions.
+Warm Cream
+HEX: #FFF0D1
+Use for:
+
+* Main backgrounds.
+* Product collection sections.
+* Editorial layouts.
+* Premium whitespace.
+Kraft Brown
+HEX: #B98750
+Use for:
+
+* Packaging.
+* Product presentation.
+* Natural material textures.
+Forest Olive
+HEX: #667447
+Use for:
+
+* Sustainability.
+* Natural ingredient storytelling.
+* Eco-friendly packaging sections.
+Charcoal
+HEX: #241A17
+Use for:
+
+* Body typography.
+* Supporting content.
+* Product descriptions.
+Design Rules
+Avoid neon colors, generic blue gradients, excessive glass effects, and futuristic technology aesthetics.
+The website should communicate:
+
+* Luxury.
+* Warmth.
+* Authenticity.
+* Tradition.
+* Freshness.
+* Craftsmanship.
+* Trust.
+* Celebration.
+Use subtle gradients, elegant shadows, natural textures, and premium lighting.
+
+
+4. TECHNOLOGY STACK
+Build the website using a modern, scalable architecture.
+Preferred technologies:
+
+* Next.js with App Router.
+* React.
+* TypeScript.
+* Tailwind CSS.
+* Three.js.
+* React Three Fiber.
+* Drei.
+* GSAP.
+* GSAP ScrollTrigger.
+* Framer Motion / Motion.
+* Lenis smooth scrolling.
+* Zustand.
+* Lucide React icons.
+* A secure database and backend.
+* Razorpay payment integration.
+* WhatsApp click-to-chat integration.
+Use reusable components.
+Implement clean folder organization.
+Use server-side validation for sensitive operations.
+Ensure the website is responsive, accessible, and performance-optimized.
+Use real working interactions rather than decorative buttons that do nothing.
+
+
+5. CINEMATIC WEBSITE INTRO
+Create a visually spectacular introductory animation.
+Scene 1: Darkness and Magic
+Start with a deep-burgundy background.
+Tiny golden particles begin appearing.
+The particles resemble magical spices floating through the air.
+Scene 2: The Chef Mascot
+The original Magic Dabba chef mascot appears.
+Animate the mascot subtly.
+Golden particles move around the chef.
+Scene 3: The Magical Box
+A realistic 3D kraft-paper dabba emerges from the background.
+The box features the original Magic Dabba logo.
+The box rotates gently.
+Its lid slowly opens.
+A warm golden glow emerges.
+Scene 4: Brand Reveal
+Golden particles form the words:
+"THE MAGIC DABBA"
+Below, reveal:
+"Magic in Every Bite"
+Scene 5: Homepage Transition
+The camera moves smoothly toward the open dabba.
+The scene transitions seamlessly into the homepage hero.
+Keep the animation elegant and brief.
+Provide a skip option and respect reduced-motion preferences.
+Do not replay a lengthy introduction on every navigation.
+
+
+6. ULTRA-PREMIUM HERO SECTION
+Create an extraordinary full-screen cinematic hero.
+Background
+Warm cream with delicate traditional Indian ornamental patterns.
+Add soft golden lighting.
+Use subtle animated particles.
+Main 3D Object
+A highly realistic premium Magic Dabba gift box.
+The packaging should have:
+
+* Realistic kraft-paper texture.
+* Golden-yellow label.
+* Royal-maroon logo.
+* Accurate chef illustration.
+* Realistic shadows.
+* Premium lighting.
+* Physically believable materials.
+The dabba should float gently.
+On cursor movement, the box should respond with subtle 3D rotation.
+Scroll Animation
+When the visitor scrolls:
+
+1. The camera slowly approaches the box.
+2. The dabba rotates.
+3. The lid opens.
+4. Golden particles emerge.
+5. Traditional laddus float outward.
+6. Murukus and savouries appear.
+7. Small bowls of aromatic podis become visible.
+8. The products rotate elegantly.
+9. The scene transitions into the product collections.
+Hero Typography
+Eyebrow:
+"AUTHENTIC HOMEMADE GOODNESS"
+Main Headline:
+"A Little Dabba. A Lot of Magic."
+Description:
+"Experience the irresistible taste of traditional Indian sweets, crispy savouries, and aromatic podis. Made with authentic recipes, packed with care, and filled with magic in every bite."
+Hero Buttons
+PRIMARY:
+"Explore Our Delights"
+SECONDARY:
+"Order on WhatsApp"
+THIRD ACTION:
+"Call to Order"
+Button Functionality
+Explore Our Delights:
+Scroll smoothly to the product collections.
+Order on WhatsApp:
+Open:
+https://wa.me/919666352299?text=Hi%20The%20Magic%20Dabba%2C%20I%20would%20like%20to%20place%20an%20order.
+Call to Order:
+Use:
+tel:+919666352299
+All actions must work on desktop and mobile.
+
+
+7. PREMIUM NAVIGATION
+Create an elegant sticky navigation bar.
+Left
+The Magic Dabba logo.
+Center
+
+* Home
+* Shop All
+* Sweets
+* Savouries
+* Podis
+* Gift Hampers
+* Our Story
+Right
+
+* Search
+* Wishlist
+* Account
+* Shopping Cart
+* WhatsApp icon
+Navigation Behavior
+Initially transparent over the hero.
+On scrolling:
+Transition into a warm-cream background with subtle blur and shadow.
+Add animated underline effects.
+Create a premium mega menu for product categories.
+On mobile:
+Use a full-screen animated menu.
+Include prominent:
+"WhatsApp Us"
+and
+"Call Now"
+buttons.
+
+
+8. PRODUCT COLLECTION SHOWCASE
+Create a luxury product collection section.
+Heading
+"Discover the Magic"
+Subtitle
+"Every Bite Tells a Delicious Story."
+Display four premium categories:
+
+1. Traditional Sweets
+2. Crispy Savouries
+3. Authentic Podis
+4. Festive Gift Sets
+Each category should feature:
+
+* Large realistic food photography.
+* Elegant typography.
+* Cinematic image reveals.
+* Soft golden lighting.
+* Premium hover effects.
+* Smooth transitions.
+* Interactive buttons.
+Hover Experience
+When hovering over a category:
+
+* The image gently enlarges.
+* The product appears to float.
+* A subtle golden glow appears.
+* The category title animates upward.
+* The Shop Collection button appears.
+Use editorial layouts rather than ordinary rectangular grids.
+
+
+9. COMPLETE PRODUCT CATALOG
+CRITICAL REQUIREMENT:
+Include every named product shown in the reference menu.
+Do not omit any product.
+Create dedicated product listings and product-detail pages.
+CATEGORY A: TRADITIONAL SWEETS
+Include all 17 products:
+
+1. Besan Laddu
+2. Boondi Laddu
+3. Dry Fruit Laddu
+4. Nuvvula Laddu
+5. Murmura Laddu
+6. Ragi Laddu
+7. Boondi Achu
+8. Palli Chikki
+9. Kaja
+10. Bellam Gavvalu
+11. Mysore Pak
+12. Rose Cookies
+13. Shakarpara
+14. Chalimidi
+15. Ariselu
+16. Sunnundalu (Sugar)
+17. Sunnundalu (Bellam)
+Each sweet must have its own product card.
+Use visually accurate imagery representing the correct sweet.
+CATEGORY B: CRISPY SAVOURIES
+Include all 8 products:
+
+1. Minapa Muruku
+2. Ribbon Muruku
+3. Butter Muruku
+4. Chegodilu
+5. Pappu Chekkalu
+6. Namakpara
+7. Mixture
+8. Karaboondhi
+Show realistic crunchy textures.
+Use warm lighting and authentic food styling.
+CATEGORY C: AUTHENTIC PODIS
+Include all 7 products:
+
+1. Idly Podi
+2. Kandhi Podi
+3. Karivepaku Podi
+4. Kakarakaya Podi
+5. Nuvvula Podi
+6. Rasam Podi
+7. Sambhar Podi
+Show premium packaging and authentic spice-powder imagery.
+CATEGORY D: FESTIVE GIFT SETS
+Create an interactive gift collection featuring:
+
+* Premium sweets boxes.
+* Savoury gift boxes.
+* Mixed gift hampers.
+* Traditional festive boxes.
+* Customizable gift combinations.
+* Corporate gifting enquiries.
+Use the kraft-paper boxes and jars shown in the reference images.
+Treat these as configurable gift concepts until actual SKUs are supplied.
+
+
+10. ULTRA-PREMIUM PRODUCT CARDS
+Every product card must include:
+
+* Product image.
+* Product name.
+* Product category.
+* Short description.
+* Pack-size options.
+* Price in INR.
+* Quantity selector.
+* Wishlist button.
+* Add to Cart.
+* Buy Now.
+* Order on WhatsApp.
+Do not fabricate prices, weights, or inventory.
+Store missing commercial information in editable product fields.
+Premium Animations
+On hover:
+
+* Product gently floats.
+* Image scales subtly.
+* Background develops a golden glow.
+* Product information transitions upward.
+* Action buttons appear smoothly.
+Add-to-Cart Animation
+When clicked:
+Animate a miniature product image toward the shopping-cart icon.
+Update the cart counter.
+Show a premium confirmation toast.
+WhatsApp Product Ordering
+Every product must have an individual WhatsApp order button.
+When clicked, open WhatsApp with a prefilled message containing:
+
+* Brand name.
+* Product name.
+* Selected pack size.
+* Selected quantity.
+* Price, if configured.
+* Request to confirm availability and delivery.
+Example message:
+"Hi The Magic Dabba! I would like to order Besan Laddu. Please confirm the available pack sizes, price, and delivery details."
+Use the WhatsApp number:
++91 96663 52299
+Construct the WhatsApp URL dynamically using the international number without spaces or the plus symbol.
+
+
+11. IMMERSIVE PRODUCT DETAIL PAGES
+Create a dedicated premium page for every product.
+Include:
+
+* Large product gallery.
+* 3D packaging preview.
+* Product title.
+* Description.
+* Ingredient details.
+* Available pack sizes.
+* Price.
+* Quantity selector.
+* Add to Cart.
+* Buy Now.
+* Order on WhatsApp.
+* Call to Order.
+* Storage information.
+* Shelf-life information.
+* Allergen information.
+* Related products.
+Do not fabricate ingredient lists, nutritional facts, shelf life, or allergens.
+Only publish verified product information.
+3D Product Viewer
+Allow customers to rotate the packaging.
+Provide smooth zoom controls.
+Use realistic lighting and textures.
+If a 3D model is unavailable, use an attractive product-image gallery.
+Contact Actions
+WhatsApp:
+Open a product-specific prefilled conversation with +91 96663 52299.
+Call:
+Open the phone dialer using:
+tel:+919666352299
+
+
+12. SIGNATURE CINEMATIC SCROLL STORY
+Create a visually stunning scroll-controlled brand-storytelling section.
+Heading
+"Made with Tradition. Packed with Magic."
+Scene 1: Traditional Kitchen
+A beautiful traditional Indian kitchen appears.
+Warm sunlight illuminates the space.
+Traditional cooking utensils and natural ingredients are visible.
+Scene 2: Homemade Sweets
+Show authentic sweets being prepared.
+Highlight:
+
+* Laddus.
+* Mysore Pak.
+* Ariselu.
+* Chikki.
+Use cinematic close-ups and realistic textures.
+Scene 3: Crispy Savouries
+Show beautifully arranged murukus and savouries.
+Use elegant slow-motion-inspired transitions.
+Scene 4: Aromatic Podis
+Show traditional spice powders in ceramic bowls.
+Animate subtle ingredient particles.
+Scene 5: Premium Packaging
+The food transitions into Magic Dabba packaging.
+The kraft-paper box closes.
+The brand logo becomes visible.
+Final Reveal
+Display:
+"Magic in Every Bite"
+Add a premium CTA:
+"Explore Our Products"
+Use GSAP ScrollTrigger for controlled cinematic transitions.
+Optimize animations for mobile devices.
+
+
+13. OUR STORY SECTION
+Heading
+"Some Flavours Feel Like Home."
+Description
+"From traditional sweets to crunchy savouries and aromatic podis, The Magic Dabba celebrates the timeless joy of homemade goodness. Every bite brings together familiar flavours, cherished traditions, and the simple happiness of sharing something delicious."
+Use:
+
+* Warm cream backgrounds.
+* Elegant serif typography.
+* Traditional decorative illustrations.
+* Premium food photography.
+* Soft scroll animations.
+Include a button:
+"Discover Our Story"
+Do not invent founders, founding dates, or business history.
+
+
+14. BRAND COMMITMENTS
+Create a beautiful premium section.
+Heading
+"Goodness You Can Taste."
+Highlight the commitments stated in the reference artwork:
+
+1. No Palm Oil
+2. No Preservatives
+3. No Added Food Colours
+4. No Unwanted Chemicals
+Use elegant illustrations and refined animation.
+Make all claims editable and verify them before publishing.
+
+
+15. SUSTAINABLE PACKAGING SECTION
+Heading
+"Thoughtfully Packed. Beautifully Shared."
+Use forest-olive and warm-cream colors.
+Display interactive 3D packaging:
+
+* Kraft-paper pouches.
+* Recyclable boxes.
+* Glass jars.
+* Premium gift containers.
+Highlight the packaging concepts from the reference images:
+
+* Recyclable materials.
+* Podi refill packs.
+* Reusable jars.
+* Return Your Dabba initiative.
+Show a premium scroll animation where a used dabba transforms into reusable packaging.
+Treat refill and return programs as proposed features until activated by the business.
+
+
+16. BUILD YOUR OWN MAGIC DABBA
+Create a visually spectacular interactive gift-box builder.
+Heading
+"Your Dabba. Your Magic."
+Allow customers to:
+
+1. Choose a gift-box design.
+2. Select traditional sweets.
+3. Select savouries.
+4. Add podis.
+5. Select quantities.
+6. Add a personalized message.
+7. Preview the box.
+8. Add the configuration to the cart.
+9. Order the customized box through WhatsApp.
+3D Interaction
+Display a realistic open Magic Dabba gift box.
+As customers select products, animate them into the box.
+Allow the box to rotate.
+Update the displayed contents dynamically.
+Calculate the total using actual configured prices.
+WhatsApp Gift Ordering
+Include:
+"Enquire on WhatsApp"
+When clicked, automatically generate a WhatsApp message listing:
+
+* Selected products.
+* Quantities.
+* Gift-box type.
+* Personalized message.
+* Total price, if available.
+Send the customer to:
+https://wa.me/919666352299
+with the encoded message.
+Do not send messages automatically without the customer's action.
+
+
+17. FESTIVE GIFTING EXPERIENCE
+Heading
+"Make Every Celebration Magical."
+Create premium gifting sections for:
+
+* Diwali.
+* Sankranti.
+* Family celebrations.
+* Weddings.
+* Corporate gifting.
+* Special occasions.
+Use golden lighting and traditional Indian decorative elements.
+Show beautifully arranged premium gift boxes.
+Include:
+"Create Your Gift Box"
+"WhatsApp for Bulk Orders"
+"Call for Custom Orders"
+Bulk Order WhatsApp Message
+"Hi The Magic Dabba! I am interested in placing a bulk or corporate gifting order. Please share the available options and pricing."
+Send enquiries to:
++91 96663 52299
+
+
+18. DELIGHTFUL UNBOXING EXPERIENCE
+Create an immersive 3D unboxing section.
+A premium Magic Dabba box appears.
+The lid opens.
+Inside, reveal:
+
+* Thank-you card.
+* Ingredient-story card.
+* Optional mini sample.
+* Verified social/contact QR code.
+Display:
+"THANK YOU"
+"THE MAGIC DABBA"
+"Magic in Every Bite"
+Use realistic paper textures and premium shadows.
+Animate the contents gently.
+Do not generate fake contact QR codes.
+
+
+19. FLOATING WHATSAPP AND CALL BUTTONS
+THIS IS A HIGH-PRIORITY FEATURE.
+Create a beautiful floating contact system visible throughout the website.
+Floating WhatsApp Button
+Position:
+Bottom-right corner.
+Design:
+
+* Recognizable WhatsApp icon.
+* Premium circular button.
+* Soft shadow.
+* Subtle entrance animation.
+* Elegant hover effect.
+On hover, display:
+"Chat with The Magic Dabba"
+On click, open:
+https://wa.me/919666352299
+with a prefilled message:
+"Hi The Magic Dabba! I would like to know more about your products and place an order."
+Floating Call Button
+Place a second floating action button near the WhatsApp button.
+Design:
+
+* Royal-maroon background.
+* White telephone icon.
+* Elegant hover animation.
+On hover, display:
+"Call Us: +91 96663 52299"
+On click:
+tel:+919666352299
+Mobile Behavior
+Both buttons must remain accessible.
+Avoid overlapping:
+
+* Shopping-cart controls.
+* Sticky checkout buttons.
+* Cookie banners.
+* Mobile navigation.
+* Other floating elements.
+Use safe-area spacing.
+Ensure buttons are accessible through keyboard navigation.
+Do not use aggressive pulsing animations.
+
+
+20. WHATSAPP ORDERING SYSTEM
+Integrate WhatsApp ordering throughout the website.
+Required Locations
+Add WhatsApp actions to:
+
+1. Homepage hero.
+2. Navigation.
+3. Product cards.
+4. Product detail pages.
+5. Shopping cart.
+6. Gift-box builder.
+7. Festive gifting.
+8. Bulk-order enquiry.
+9. Contact page.
+10. Footer.
+11. Floating contact widget.
+Cart-to-WhatsApp Feature
+Add a button:
+"Order Cart on WhatsApp"
+When clicked:
+Generate a formatted order enquiry containing:
+
+* Customer-selected products.
+* Product quantities.
+* Selected pack sizes.
+* Item prices, if configured.
+* Total amount, if calculable.
+* Request for delivery confirmation.
+Example:
+"Hello The Magic Dabba!
+I would like to place an order.
+Items:
+
+1. Besan Laddu - Quantity: 2
+2. Minapa Muruku - Quantity: 1
+3. Idly Podi - Quantity: 1
+Please confirm the total price, availability, and delivery details.
+Thank you!"
+Open WhatsApp using:
+https://wa.me/919666352299
+with the complete URL-encoded order message.
+Use proper URL encoding.
+Do not expose customer payment information.
+Do not automatically mark a WhatsApp enquiry as a completed or paid order.
+
+
+21. CLICK-TO-CALL INTEGRATION
+Use the official business number:
++91 96663 52299
+Add click-to-call functionality in:
+
+* Homepage.
+* Navigation.
+* Product pages.
+* Gift enquiry section.
+* Contact page.
+* Footer.
+* Floating call button.
+Use the telephone URI:
+tel:+919666352299
+Button Labels
+Use context-appropriate labels:
+
+* Call Now
+* Call to Order
+* Speak With Us
+* Call for Bulk Orders
+* Contact The Magic Dabba
+On desktop, allow supported calling applications to handle the link.
+On mobile, open the device's telephone dialer.
+
+
+22. PREMIUM CONTACT PAGE
+Create a dedicated contact page.
+Heading
+"Let's Make Something Magical."
+Supporting Text
+"Have a question, craving something delicious, or planning a special celebration? We're just a message or call away."
+Contact Information
+BUSINESS:
+The Magic Dabba
+PHONE:
++91 96663 52299
+WHATSAPP:
++91 96663 52299
+Primary Buttons
+"Chat on WhatsApp"
+"Call Now"
+Contact Form
+Fields:
+
+* Full Name.
+* Phone Number.
+* Email Address.
+* Enquiry Type.
+* Message.
+Enquiry types:
+
+* Product Enquiry.
+* Order Enquiry.
+* Bulk Orders.
+* Corporate Gifting.
+* Custom Gift Boxes.
+* General Enquiry.
+Implement proper form validation and a secure submission handler.
+Do not display a fake success message without successfully saving or transmitting the enquiry.
+
+
+23. PREMIUM SHOPPING CART
+Create an elegant slide-out shopping cart.
+Include:
+
+* Product thumbnails.
+* Product names.
+* Pack sizes.
+* Quantity controls.
+* Remove item.
+* Subtotal.
+* Shipping calculation.
+* Discount field.
+* Checkout button.
+* WhatsApp order button.
+Cart Animations
+Use smooth slide transitions.
+Animate item additions.
+Display premium confirmation messages.
+Cart WhatsApp CTA
+Label:
+"Order via WhatsApp"
+Generate a dynamic message using the actual cart contents.
+Send the enquiry to:
++91 96663 52299
+
+
+24. COMPLETE E-COMMERCE FUNCTIONALITY
+Build functional e-commerce features:
+
+* Product browsing.
+* Search.
+* Category filtering.
+* Sorting.
+* Wishlist.
+* Shopping cart.
+* Customer accounts.
+* Guest checkout.
+* Shipping address forms.
+* Order confirmation.
+* Order history.
+* Inventory management.
+* Discount-code support.
+* WhatsApp ordering.
+* Telephone ordering.
+Payment Integration
+Prepare secure integration for:
+
+* Razorpay.
+* UPI.
+* Debit cards.
+* Credit cards.
+Never simulate a successful payment.
+Use verified server-side payment processing.
+Order Management
+Provide an admin structure for:
+
+* Products.
+* Pricing.
+* Stock.
+* Orders.
+* Customer enquiries.
+* Gift-box configurations.
+* Promotional banners.
+
+
+25. CUSTOMER REVIEWS
+Heading
+"Little Moments. Big Smiles."
+Create elegant testimonial cards.
+Use warm cream and golden-yellow accents.
+Support:
+
+* Customer name.
+* Review text.
+* Product purchased.
+* Rating.
+* Review date.
+Do not invent testimonials or customer ratings.
+Only display genuine approved reviews.
+
+
+26. PREMIUM FOOTER
+Create a deep-burgundy footer with golden ornaments.
+Brand
+THE MAGIC DABBA
+"Magic in Every Bite"
+Shop
+
+* All Products
+* Traditional Sweets
+* Crispy Savouries
+* Authentic Podis
+* Gift Hampers
+About
+
+* Our Story
+* Brand Commitments
+* Sustainable Packaging
+Customer Support
+
+* Contact Us
+* FAQ
+* Shipping Policy
+* Returns and Refunds
+* Privacy Policy
+Contact
+Phone:
++91 96663 52299
+WhatsApp:
++91 96663 52299
+Footer Buttons
+"WhatsApp Us"
+"Call Now"
+Ensure both buttons are functional.
+Add social icons only for verified profiles.
+Use the original chef mascot as a subtle animated decorative element.
+
+
+27. ADVANCED ANIMATION SYSTEM
+Use premium motion design throughout.
+Implement:
+
+* Cinematic page transitions.
+* Smooth scrolling.
+* Scroll-triggered animations.
+* 3D product rotations.
+* Animated packaging.
+* Floating food elements.
+* Golden particle effects.
+* Depth-based parallax.
+* Staggered typography.
+* Magnetic buttons.
+* Premium hover effects.
+* Smooth image reveals.
+* Interactive product galleries.
+* Scroll-controlled camera movement.
+* Luxury unboxing animations.
+* Shopping-cart transitions.
+* Animated navigation.
+* Responsive mobile motion.
+Motion Quality
+Animations must feel:
+
+* Smooth.
+* Elegant.
+* Natural.
+* Sophisticated.
+* Premium.
+* Purposeful.
+Avoid excessive bouncing, flashing, and distracting movement.
+Use consistent easing and animation timing.
+
+
+28. TYPOGRAPHY
+Use premium editorial typography.
+Heading Fonts
+Cormorant Garamond or Playfair Display.
+Body Fonts
+Manrope or DM Sans.
+Decorative Typography
+Use elegant serif lettering inspired by traditional Indian packaging.
+Maintain:
+
+* Strong hierarchy.
+* Oversized headings.
+* Excellent readability.
+* Generous whitespace.
+* Responsive font sizes.
+
+
+29. MOBILE-FIRST EXPERIENCE
+The mobile website must look as premium as the desktop version.
+Implement:
+
+* Responsive navigation.
+* Touch-friendly product cards.
+* Mobile-optimized 3D.
+* Swipeable product galleries.
+* Sticky Add to Cart.
+* Floating WhatsApp button.
+* Floating Call button.
+* Fast image loading.
+* Smooth mobile animations.
+* Accessible checkout forms.
+* Optimized shopping cart.
+Test across common mobile screen sizes.
+Ensure no horizontal overflow.
+Maintain excellent usability even on devices with limited graphics performance.
+
+
+30. SEO AND PERFORMANCE
+Implement:
+
+* Semantic HTML.
+* SEO-friendly URLs.
+* Product metadata.
+* Structured product data.
+* Image optimization.
+* Lazy loading.
+* Code splitting.
+* Accessible navigation.
+* Responsive images.
+* Fast page transitions.
+* Sitemap.
+* Robots configuration.
+* Core Web Vitals optimization.
+Optimize 3D scenes.
+Provide static image fallbacks where appropriate.
+Respect reduced-motion preferences.
+The website must remain fast and functional.
+
+
+31. COMPLETE WEBSITE PAGES
+Build all the following pages:
+
+1. Homepage
+2. Shop All
+3. Traditional Sweets
+4. Crispy Savouries
+5. Authentic Podis
+6. Festive Gift Sets
+7. Product Detail Pages
+8. Build Your Own Dabba
+9. Our Story
+10. Sustainable Packaging
+11. Contact Us
+12. Shopping Cart
+13. Checkout
+14. Customer Account
+15. Wishlist
+16. Order History
+17. FAQ
+18. Shipping Policy
+19. Returns and Refunds
+20. Privacy Policy
+21. Terms and Conditions
+Every page must have a consistent premium visual identity.
+Do not leave pages unfinished.
+Use editable policy templates until real business policies are provided.
+
+
+32. PRODUCT DATA AND ADMIN MANAGEMENT
+Create a structured product catalog.
+Each product should support:
+
+* Product ID.
+* Name.
+* Category.
+* Description.
+* Images.
+* Price.
+* Pack sizes.
+* Stock.
+* Ingredients.
+* Allergens.
+* Shelf life.
+* Storage instructions.
+* Availability.
+* Featured status.
+Seed the catalog with all 32 named products from the reference menu.
+Use editable fields for missing information.
+Do not invent prices, ingredients, certifications, inventory, or nutritional claims.
+Create a manageable structure for adding products and changing information later.
+
+
+33. CONTACT CONFIGURATION
+IMPORTANT:
+Use the following number consistently across the entire website.
+BUSINESS NAME:
+The Magic Dabba
+DISPLAY PHONE NUMBER:
++91 96663 52299
+TELEPHONE ACTION:
+tel:+919666352299
+WHATSAPP BUSINESS NUMBER:
+919666352299
+WHATSAPP BASE URL:
+https://wa.me/919666352299
+DEFAULT WHATSAPP MESSAGE:
+"Hi The Magic Dabba! I would like to know more about your delicious homemade sweets, savouries, and podis."
+Use a centralized configuration for all contact information.
+Do not hardcode different phone numbers in different components.
+Ensure every WhatsApp button and telephone action references this single configuration.
+Do not use the older phone numbers visible in the reference artwork.
+The updated number +91 96663 52299 is the only number to display on the website.
+
+
+34. ACCESSIBILITY AND USER EXPERIENCE
+Ensure:
+
+* Keyboard-accessible navigation.
+* Visible focus states.
+* Readable color contrast.
+* Accessible forms.
+* Descriptive button labels.
+* Screen-reader support.
+* Reduced-motion support.
+* Touch-friendly controls.
+* Clear loading states.
+* Helpful error messages.
+* Responsive layouts.
+WhatsApp and Call buttons must have accessible names.
+Animations must never prevent customers from completing purchases.
+
+
+35. FINAL DEVELOPMENT REQUIREMENTS
+Do not produce a generic mockup.
+Do not create a single static homepage.
+Do not stop after completing the hero section.
+Build a complete, polished, scalable e-commerce website.
+Mandatory Deliverables
+
+1. Fully responsive premium website.
+2. Original brand identity preserved.
+3. Cinematic 3D hero animation.
+4. Premium product collection pages.
+5. All 32 named products.
+6. Product-detail pages.
+7. Interactive gift-box builder.
+8. Advanced scroll animations.
+9. Functional shopping cart.
+10. WhatsApp ordering integration.
+11. One-click calling integration.
+12. Floating WhatsApp and Call buttons.
+13. Contact page.
+14. Gift and bulk-order enquiries.
+15. Mobile-responsive design.
+16. SEO-ready architecture.
+17. Accessible user interface.
+18. Scalable product management.
+19. Secure checkout integration architecture.
+20. Optimized performance.
+Quality Assurance
+Before completion, verify:
+
+* Every product is included.
+* All navigation links work.
+* WhatsApp buttons open the correct number.
+* Call buttons use the correct telephone URI.
+* Product-specific WhatsApp messages contain the selected product.
+* Cart WhatsApp messages contain the actual cart contents.
+* The mobile layout works correctly.
+* All product images load.
+* The shopping cart updates correctly.
+* Checkout does not falsely confirm payments.
+* Animations do not block interactions.
+* The website uses the correct brand colors.
+* The original logo is preserved.
+* No old contact numbers appear.
+* No fabricated business information is published.
+
+
+36. FINAL CREATIVE DIRECTION
+Imagine a traditional South Indian homemade-food brand transformed into an extraordinary international luxury digital flagship store.
+The warmth of homemade food.
+The richness of Indian tradition.
+The beauty of golden-yellow and royal-maroon branding.
+The authenticity of kraft-paper packaging.
+The elegance of premium editorial design.
+The magic of cinematic 3D animations.
+The convenience of modern e-commerce.
+The simplicity of ordering directly through WhatsApp.
+Everything should come together in one unforgettable shopping experience.
+THE MAGIC DABBA
+Magic in Every Bite.
+WhatsApp & Call: +91 96663 52299
+Now create the complete, production-quality, ultra-premium, 3D animated e-commerce website using the provided reference images and all the requirements above.

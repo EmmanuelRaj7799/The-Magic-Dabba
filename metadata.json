@@ -1,0 +1,6 @@
+{
+  "name": "The Magic Dabba",
+  "description": "Authentic South Indian homemade sweets, crispy savouries, aromatic podis, and luxury festive gift hampers — Magic in Every Bite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
